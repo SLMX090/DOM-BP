@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <script src="JS.js" defer></script>
+    <link rel="stylesheet" href="Stilo.css">
+</head>
+<body>
+    <div id="contenedor">
+    <h1 id="titulo">Hola, soy un texto estático</h1>
+    <p class="descripcion">Este texto cambiará cuando presiones el botón.</p>
+    <p class="descripcion" id="miParrafo">Este texto va a desaparecer.</p>
+    <button id="miBoton">¡Haz clic aquí!</button>
+</div>
+<div id="app-tareas" style="margin-top: 30px; border-top: 2px solid black; padding-top: 20px;">
+    <h2>Mi Lista de Tareas</h2>
+    
+    <input type="text" id="cajaTarea" placeholder="Escribe una tarea nueva...">
+    <button id="btnAgregarTarea">Agregar</button>
+
+    <ul id="listaTareas">
+        </ul>
+</div>
+</body>
+</html>
